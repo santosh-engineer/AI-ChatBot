@@ -50,5 +50,5 @@ python chatbot.py
 
 ## 👨‍💻 Author
 
-Shaik Razak
+Santosh Kumar
 
