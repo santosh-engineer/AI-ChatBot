@@ -31,7 +31,7 @@ AI-ChatBox
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/Shaik-Razak872/AI-ChatBox.git
+git clone https://github.com/Santosh-engineer/AI-ChatBox.git
 cd AI-ChatBox
 pip install -r requirements.txt
 python chatbot.py
